@@ -1,0 +1,22 @@
+# Источники изображений
+
+Репродукции скачиваются без обработки. PD — общественное достояние согласно странице Commons; CC BY-SA — сохранять атрибуцию и лицензию, указывать изменения. Даты создания произведений не равны датам изображённых событий.
+
+| Файл | Автор и название | Источник | Лицензия | Примечание | Статус |
+|---|---|---|---|---|---|
+| 01-smuta.jpg | С. В. Иванов — «Смута» (1897) | [Commons](https://commons.wikimedia.org/wiki/File:Time_of_troubles_by_S.V.Ivanov_%281897%29.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) | 1200×944; не увеличивать искусственно. | OK |
+| 02-tsarevich.jpg | М. В. Нестеров — «Дмитрий царевич убиенный» (1899); фото Shakko | [Commons](https://commons.wikimedia.org/wiki/File:Tzarevich_Dmitriy_by_Nesterov_%281899%2C_GRM%29.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |  | OK |
+| 03-famine.jpg | Голод в Москве в 1601 году, гравюра, неизвестный автор | [Commons](https://commons.wikimedia.org/wiki/File:Golod.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) | 400×246; использовать небольшим форматом. | OK |
+| 04-yuriev-day.jpg | С. В. Иванов — «Юрьев день» (1908) | [Commons](https://commons.wikimedia.org/wiki/File:S._V._Ivanov._Yuri%27s_Day._%281908%29.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 05-neighbours-map.svg | Карта Речи Посполитой и соседей около 1600 г.; Grandiose, на основе Halibutt (2011) | [Commons](https://commons.wikimedia.org/wiki/File:Map_of_Poland_and_Lithuania_in_1600.svg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Легенда на странице источника. | OK |
+| 06-godunov.jpg | Борис Годунов; неизвестный художник, конец XVII — начало XVIII в.; загрузил Arpieyn I | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Boris_Godunov.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |  | OK |
+| 07-false-dmitry.jpg | Лжедмитрий I; неизвестный художник, около 1606, Вавельский замок | [Commons](https://commons.wikimedia.org/wiki/File:False_Dmitriy_I.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) | 512×668. | OK |
+| 08-shuisky.jpg | Василий Шуйский; неизвестный художник, XVII–XVIII вв. | [Commons](https://commons.wikimedia.org/wiki/File:Vasily_Shuysky.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 09-tushino.jpg | Лжедмитрий II; неизвестный гравёр XVII–XVIII вв. | [Commons](https://commons.wikimedia.org/wiki/File:False_Dmitriy_II_%28engraving%29_01.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) | Условное изображение, не достоверный прижизненный портрет. | OK |
+| 10-klushino.png | Шимон Богушович — «Битва при Клушине», около 1620 | [Commons](https://commons.wikimedia.org/wiki/File:Battle_of_Klushino_1610.PNG) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 11-moscow.jpg | Э. Лисснер — «Изгнание поляков из Кремля Пожарским» (1938) | [Commons](https://commons.wikimedia.org/wiki/File:Lissner.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 12-first-militia.jpg | Томаш Маковский — Несвижский план Москвы (1611) | [Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D1%81%D0%B2%D0%B8%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B._1611.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) | Замена: карта города, не изображение руководителей ополчения. | OK |
+| 13-second-militia.jpg | К. Е. Маковский — «Воззвание Минина» (1896), фрагмент | [Commons](https://commons.wikimedia.org/wiki/File:Makovsky%2C_Konstantin_-_Appeal_of_Minin.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 14-romanov.jpg | Г. И. Угрюмов — «Призвание Михаила Фёдоровича Романова на царство» | [Commons](https://commons.wikimedia.org/wiki/File:Vocation_of_Mikhail_Romanov_%28Grigoriy_Ugryumov%29.jpg) | [PD](https://creativecommons.org/publicdomain/mark/1.0/) |  | OK |
+| 15a-stolbovo.svg | Столбовский мир (1617); Area shifts (2020) | [Commons](https://commons.wikimedia.org/wiki/File:1617_Treaty_of_Stolbovo.svg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |  | OK |
+| 15b-deulino.png | Деулинское перемирие; Maciej Szczepańczyk (Mathiasrex), на основе Halibutt (2011) | [Commons](https://commons.wikimedia.org/wiki/File:Truce_of_Deulino_1618-1619.PNG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |  | OK |
