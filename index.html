@@ -3,109 +3,306 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Смутное время — текстовый прототип</title>
+<link rel="icon" href="data:,">
+<title>Смутное время — 1598–1613</title>
 <meta name="description" content="История Смутного времени: причины, события и последствия государственного кризиса 1598–1613 годов.">
-<style>
-:root{--ink:#202020;--muted:#626262;--line:#d5d5d5;--paper:#fff;--placeholder:#f4f4f4;--width:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:4px}a:hover{color:#777}a:focus-visible{outline:2px solid #444;outline-offset:4px}.wrap{max-width:var(--width);margin:auto;padding-inline:32px}.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-block:20px}.brand{font-weight:750;text-decoration:none}.nav{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}.section{border-bottom:1px solid var(--line);padding-block:76px}.kicker{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:0 0 14px}.date{font-size:16px;font-weight:650;color:var(--muted);margin:0 0 8px}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(52px,9vw,108px);margin-bottom:20px}h2{font-size:clamp(34px,5vw,58px);margin-bottom:24px}h3{font-size:clamp(23px,2.7vw,32px);margin-bottom:14px}p{margin-bottom:14px}p:last-child{margin-bottom:0}.lede{font-size:clamp(19px,2.3vw,26px);line-height:1.5;max-width:780px}.measure{max-width:760px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;align-items:start}.split.reverse{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.split.reverse figure{order:2}.hero{text-align:center;padding-block:72px 56px}.hero .lede{margin-inline:auto}.hero figure{margin-top:36px}.hero-link{display:inline-block;margin-top:24px}.media{margin:0;min-width:0}.ph{background:var(--placeholder);border:1px dashed #b6b6b6;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;min-height:145px;padding:24px;color:var(--muted);aspect-ratio:16/9}.ph strong{font-size:13px;letter-spacing:.08em;text-transform:uppercase}.ph span{font-size:14px;max-width:400px}.portrait .ph{aspect-ratio:4/5}.wide .ph{aspect-ratio:2.5/1}figcaption{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.5}.entry{border-top:1px solid var(--line);padding-top:22px}.entry .media{margin-bottom:18px}.entry p{max-width:580px}.sub{margin-top:42px;padding-top:30px;border-top:1px solid var(--line)}.callout{border-left:3px solid #555;padding:4px 0 4px 20px;margin-top:28px;max-width:850px}.callout h3{font-size:22px}.callout p{margin:0}.big-number{font-size:clamp(74px,13vw,148px);font-weight:700;letter-spacing:-.09em;line-height:.95;margin:0 0 16px}.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}.comparison>article{padding:26px 26px 26px 0}.comparison>article+article{border-left:1px solid var(--line);padding:26px 0 26px 26px}.comparison .media{margin-bottom:20px}.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px}.timeline article{border-top:2px solid var(--ink);padding-top:17px}.timeline strong{font-size:clamp(23px,3vw,36px);line-height:1.1;display:block;margin-bottom:12px;letter-spacing:-.04em}.timeline p{font-size:14px}.listrows{display:grid;gap:0}.listrows article{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;border-top:1px solid var(--line);padding:24px 0}.listrows article:last-child{border-bottom:1px solid var(--line)}.listrows .num{font-size:24px;color:var(--muted)}.listrows h3{font-size:25px}.sources{list-style:none;padding:0;margin:0}.sources li{padding:16px 0;border-top:1px solid var(--line)}.sources li p{font-size:14px;color:var(--muted);margin-top:6px}.footer{padding-block:32px;color:var(--muted);font-size:13px}.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.muted{color:var(--muted)}.center{text-align:center}.center .measure{margin-inline:auto}.after-media{margin-top:28px}.short{max-width:580px}.section-index{font-variant-numeric:tabular-nums}@media(max-width:720px){.wrap{padding-inline:20px}.section{padding-block:48px}.hero{padding-block:50px 40px}.grid,.split,.split.reverse,.comparison{grid-template-columns:1fr;gap:24px}.split.reverse figure{order:0}.comparison>article,.comparison>article+article{padding:20px 0;border-left:0}.comparison>article+article{border-top:1px solid var(--line)}.timeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.listrows article{grid-template-columns:40px 1fr;gap:12px}.nav{gap:12px}.portrait .ph{aspect-ratio:4/3}.wide .ph{aspect-ratio:16/9}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.top,.hero-link{display:none}.section{padding-block:30px}body{font-size:11pt}.ph{min-height:70px}h1{font-size:45pt}h2{font-size:26pt}figure,.entry,.comparison article{break-inside:avoid}}
-</style>
+<link rel="preload" href="assets/fonts/Cormorant-500.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
 </head>
 <body id="top">
-<header class="top"><div class="wrap"><a class="brand" href="#top">Смутное время</a><nav class="nav" aria-label="Разделы сайта"><a href="#intro">О Смуте</a><a href="#causes">Причины</a><a href="#godunov">Ход событий</a><a href="#consequences">Последствия</a><a href="#sources">Источники</a></nav></div></header>
 <main>
 <!-- 01 / Hero -->
-<section class="section hero" id="hero" aria-labelledby="hero-title"><div class="wrap">
-<p class="kicker">Россия на рубеже XVI–XVII веков</p>
+<section class="section hero" id="hero" aria-labelledby="hero-title">
+<div class="scene">
+<figure class="media wide"><img fetchpriority="high" src="assets/images/01-smuta.jpg" width="1200" height="944" alt="Толпа на площади, над людьми поднята икона">
+<figcaption>С. В. Иванов — «Смута» (1897) · <a href="https://commons.wikimedia.org/wiki/File:Time_of_troubles_by_S.V.Ivanov_%281897%29.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<header class="top">
+<div class="wrap"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="-23 -23 46 46" fill="none" stroke="currentColor" stroke-width="1.25"><path transform="rotate(0)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(45)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(90)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(135)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(180)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(225)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(270)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><path transform="rotate(315)" d="M0 -3 Q-7 -10 0 -21 Q7 -10 0 -3 L0 -16"/><circle r="12"/></svg>Смутное время</a>
+<nav class="nav" aria-label="Разделы сайта"><a href="#intro">О Смуте</a><a href="#causes">Причины</a><a href="#godunov">Ход событий</a><a href="#consequences">Последствия</a><a href="#sources">Источники</a></nav></div></header>
+<div class="cover">
+<div class="period">
 <p class="date">1598–1613</p>
-<h1 id="hero-title">Смутное время</h1>
-<p class="lede">От династического кризиса к восстановлению государства</p>
-<figure class="media wide"><div class="ph"><strong>Изображение 01 · Hero</strong><span>Масштабная историческая картина, передающая атмосферу Смуты</span></div><figcaption>Место для названия произведения, автора, года создания и источника.</figcaption></figure>
-<a class="hero-link" href="#intro">Начать чтение ↓</a>
-</div></section>
+<p class="kicker">Россия на рубеже XVI–XVII веков</p></div>
+<h1 id="hero-title"><span>Смутное</span> <span>время</span></h1>
+<p class="lede">От династического кризиса к восстановлению государства</p>
+</div>
+<a class="hero-link" href="#intro"><svg aria-hidden="true" viewBox="0 0 52 52" fill="none" stroke="currentColor"><circle cx="26" cy="26" r="24" stroke-dasharray="1 2.77" stroke-width="4"/><path d="M26 14V38M18 29L26 38L34 29"/></svg>Начать чтение</a>
+</div>
+</section>
 <!-- 02 / Introduction -->
-<section class="section" id="intro" aria-labelledby="intro-title"><div class="wrap">
+<section class="section" id="intro" aria-labelledby="intro-title">
+<div class="wrap">
 <p class="kicker">01 / Введение</p>
-<div class="split"><div><p class="big-number">15 лет</p><h2 id="intro-title">Государство в кризисе</h2></div><div>
+<div class="split"><div>
+<p class="big-number">15 лет</p>
+<h2 id="intro-title">Государство в кризисе</h2></div><div>
 <p class="lede">Смутное время, или Смута, — глубокий кризис Российского государства на рубеже XVI–XVII веков.</p>
 <p>Он начался с династического кризиса, обострился из-за голода и борьбы за престол и привёл к вооружённому противостоянию внутри страны и иностранной интервенции.</p>
 <p>Основные хронологические рамки Смуты — 1598–1613 годы: от смерти царя Фёдора Ивановича до избрания Михаила Романова. Однако войны с соседними государствами завершились только в 1617–1618 годах.</p>
 </div></div>
-</div></section>
+</div>
+</section>
 <!-- 03 / Causes -->
-<section class="section" id="causes" aria-labelledby="causes-title"><div class="wrap">
-<p class="kicker">02 / Причины и факторы кризиса</p><h2 id="causes-title">Как всё началось</h2>
+<section class="section" id="causes" aria-labelledby="causes-title">
+<div class="wrap">
+<p class="kicker">02 / Причины и факторы кризиса</p>
+<h2 id="causes-title">Как всё началось</h2>
 <p class="lede">Смута стала результатом нескольких взаимосвязанных кризисов. Династический разрыв, хозяйственное разорение и социальные противоречия ослабили страну, а вмешательство соседних государств углубило конфликт.</p>
 <div class="grid after-media">
-<article class="entry"><p class="kicker">01 / Власть</p><figure class="media"><div class="ph"><strong>Изображение 02</strong><span>Царевич Дмитрий, Фёдор Иванович или генеалогическая схема</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><h3>Династический кризис</h3><p>В 1591 году в Угличе погиб царевич Дмитрий, младший сын Ивана IV. В 1598 году умер его старший брат Фёдор Иванович, не оставив наследника. Московская царская линия Рюриковичей прервалась. Земский собор избрал Бориса Годунова, но борьба за престол продолжилась.</p></article>
-<article class="entry"><p class="kicker">02 / Хозяйство</p><figure class="media"><div class="ph"><strong>Изображение 03</strong><span>Хозяйственное разорение или Великий голод</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><h3>Хозяйственное разорение</h3><p>Последствия Ливонской войны и опричнины ослабили хозяйство страны. Неурожаи 1601–1603 годов вызвали массовый голод и усилили недовольство властью.</p></article>
-<article class="entry"><p class="kicker">03 / Общество</p><figure class="media"><div class="ph"><strong>Изображение 04</strong><span>Историческая иллюстрация жизни населения или социальных противоречий</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><h3>Социальное напряжение</h3><p>Ограничение крестьянских переходов и сыск беглых крестьян усиливали недовольство. В борьбу включились бояре, служилые люди, казаки и крестьяне, интересы которых не всегда совпадали.</p></article>
-<article class="entry"><p class="kicker">04 / Внешнее вмешательство</p><figure class="media"><div class="ph"><strong>Изображение 05</strong><span>Историческая карта России и соседних государств</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><h3>Вмешательство соседей</h3><p>Первоначально Лжедмитрия I поддерживали отдельные магнаты Речи Посполитой. Позднее во внутренний конфликт вмешались войска Речи Посполитой и Швеции, что значительно углубило кризис.</p></article>
-</div></div></section>
-<!-- 04 / Godunov -->
-<section class="section" id="godunov" aria-labelledby="godunov-title"><div class="wrap">
-<p class="kicker">03 / Ход событий · Глава I</p><p class="date">1598–1605</p><h2 id="godunov-title">Борис Годунов и появление самозванца</h2>
-<div class="split"><figure class="media portrait"><div class="ph"><strong>Изображение 06</strong><span>Портрет Бориса Годунова</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><div>
-<p class="lede">После прекращения династии Рюриковичей царём стал Борис Годунов, уже игравший ведущую роль в управлении государством при Фёдоре Ивановиче.</p>
-<p>На фоне Великого голода 1601–1603 годов и недовольства властью распространились слухи, что царевич Дмитрий якобы выжил. Самозванец, известный как Лжедмитрий I, объявил себя спасшимся царевичем. Обычно его отождествляют с беглым монахом Григорием Отрепьевым, хотя полной уверенности в его личности нет.</p>
-<p>В 1604 году Лжедмитрий вступил в Россию при поддержке отдельных магнатов Речи Посполитой, части казаков и ряда юго-западных городов. Это ещё не было официальным вступлением Речи Посполитой в войну.</p>
-<p>В начале 1605 года царские войска разгромили самозванца при Добрыничах. Однако после внезапной смерти Годунова часть правительственного войска перешла на его сторону. Сын Бориса, Фёдор II, недолго удерживал престол и был убит. Лжедмитрий вошёл в Москву и венчался на царство.</p>
+<article class="entry">
+<p class="kicker">01 / Власть</p>
+<figure class="media"><img loading="lazy" src="assets/images/02-tsarevich.jpg" width="2119" height="2461" alt="Царевич Дмитрий на картине Нестерова">
+<figcaption>М. В. Нестеров — «Дмитрий царевич убиенный» (1899); фото Shakko · <a href="https://commons.wikimedia.org/wiki/File:Tzarevich_Dmitriy_by_Nesterov_%281899%2C_GRM%29.jpg">Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<h3>Династический кризис</h3>
+<p>В 1591 году в Угличе погиб царевич Дмитрий, младший сын Ивана IV. В 1598 году умер его старший брат Фёдор Иванович, не оставив наследника. Московская царская линия Рюриковичей прервалась. Земский собор избрал Бориса Годунова, но борьба за престол продолжилась.</p>
+</article>
+<article class="entry">
+<p class="kicker">02 / Хозяйство</p>
+<figure class="media"><img loading="lazy" src="assets/images/03-famine.jpg" width="400" height="246" alt="Голод в Москве в 1601 году">
+<figcaption>Голод в Москве в 1601 году, гравюра, неизвестный автор · <a href="https://commons.wikimedia.org/wiki/File:Golod.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<h3>Хозяйственное разорение</h3>
+<p>Последствия Ливонской войны и опричнины ослабили хозяйство страны. Неурожаи 1601–1603 годов вызвали массовый голод и усилили недовольство властью.</p>
+</article>
+<article class="entry">
+<p class="kicker">03 / Общество</p>
+<figure class="media"><img loading="lazy" src="assets/images/04-yuriev-day.jpg" width="2626" height="1941" alt="Юрьев день">
+<figcaption>С. В. Иванов — «Юрьев день» (1908) · <a href="https://commons.wikimedia.org/wiki/File:S._V._Ivanov._Yuri%27s_Day._%281908%29.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<h3>Социальное напряжение</h3>
+<p>Ограничение крестьянских переходов и сыск беглых крестьян усиливали недовольство. В борьбу включились бояре, служилые люди, казаки и крестьяне, интересы которых не всегда совпадали.</p>
+</article>
+<article class="entry">
+<p class="kicker">04 / Внешнее вмешательство</p>
+<figure class="media"><a href="assets/images/05-neighbours-map.svg" aria-label="Открыть в полном размере — Речь Посполитая и соседние государства около 1600 года"><img class="color-map" loading="lazy" src="assets/images/05-neighbours-map.svg" width="845" height="639" alt="Речь Посполитая и соседние государства около 1600 года"></a>
+<figcaption>Карта Речи Посполитой и соседей около 1600 г. (район Риги, Пскова и Новгорода); Grandiose, на основе Halibutt (2011) · <a href="https://commons.wikimedia.org/wiki/File:Map_of_Poland_and_Lithuania_in_1600.svg">Легенда на Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure>
+<h3>Вмешательство соседей</h3>
+<p>Первоначально Лжедмитрия I поддерживали отдельные магнаты Речи Посполитой. Позднее во внутренний конфликт вмешались войска Речи Посполитой и Швеции, что значительно углубило кризис.</p>
+</article>
 </div></div>
-</div></section>
+</section>
+<!-- 04 / Godunov -->
+<section class="section" id="godunov" aria-labelledby="godunov-title">
+<div class="wrap">
+<div class="split">
+<figure class="media portrait"><img loading="lazy" src="assets/images/06-godunov.jpg" width="1599" height="2048" alt="Портрет Бориса Годунова">
+<figcaption>Борис Годунов; неизвестный художник, конец XVII — начало XVIII в.; загрузил Arpieyn I · <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Boris_Godunov.jpg">Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure><div>
+<p class="kicker">03 / Ход событий · Глава I</p>
+<p class="date">1598–1605</p>
+<h2 id="godunov-title">Борис Годунов и появление самозванца</h2>
+<p class="lede">После прекращения династии Рюриковичей царём стал Борис Годунов, уже игравший ведущую роль в управлении государством при Фёдоре Ивановиче.</p>
+<p>На фоне Великого голода <strong>1601–1603</strong> годов и недовольства властью распространились слухи, что царевич Дмитрий якобы выжил. Самозванец, известный как Лжедмитрий I, объявил себя спасшимся царевичем. Обычно его отождествляют с беглым монахом Григорием Отрепьевым, хотя полной уверенности в его личности нет.</p>
+<p class="fact"><strong>В 1604 году</strong> Лжедмитрий вступил в Россию при поддержке отдельных магнатов Речи Посполитой, части казаков и ряда юго-западных городов. Это ещё не было официальным вступлением Речи Посполитой в войну.</p>
+<p class="fact"><strong>В начале 1605 года</strong> царские войска разгромили самозванца при Добрыничах. Однако после внезапной смерти Годунова часть правительственного войска перешла на его сторону. Сын Бориса, Фёдор II, недолго удерживал престол и был убит. Лжедмитрий вошёл в Москву и венчался на царство.</p>
+</div></div>
+</div>
+</section>
 <!-- 05 / False Dmitry -->
-<section class="section" id="dmitry" aria-labelledby="dmitry-title"><div class="wrap">
-<p class="kicker">04 / Ход событий · Глава II</p><p class="date">1605–1606</p><h2 id="dmitry-title">Лжедмитрий I</h2>
-<div class="split reverse"><figure class="media portrait"><div class="ph"><strong>Изображение 07</strong><span>Портрет Лжедмитрия I или историческая иллюстрация его правления</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><div>
+<section class="section" id="dmitry" aria-labelledby="dmitry-title">
+<div class="wrap">
+<div class="split reverse">
+<figure class="media portrait"><img loading="lazy" src="assets/images/07-false-dmitry.jpg" width="512" height="668" alt="Портрет Лжедмитрия I">
+<figcaption>Лжедмитрий I; неизвестный художник, около 1606, Вавельский замок · <a href="https://commons.wikimedia.org/wiki/File:False_Dmitriy_I.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure><div>
+<p class="kicker">04 / Ход событий · Глава II</p>
+<p class="date">1605–1606</p>
+<h2 id="dmitry-title">Лжедмитрий I</h2>
 <p class="lede">Самозванец занял престол, но не смог удержать власть.</p>
 <p>Его брак с Мариной Мнишек и присутствие в Москве многочисленной польской свиты усилили недовольство, которым воспользовались противники царя.</p>
-<p>В мае 1606 года Лжедмитрий I был убит в результате заговора. Новым царём стал Василий Шуйский, однако его власть признали не везде. Вновь распространились слухи о спасении Дмитрия, и борьба за престол продолжилась.</p>
-</div></div></div></section>
+<p class="fact">В мае 1606 года Лжедмитрий I был убит в результате заговора. Новым царём стал Василий Шуйский, однако его власть признали не везде. Вновь распространились слухи о спасении Дмитрия, и борьба за престол продолжилась.</p>
+</div></div></div>
+</section>
 <!-- 06 / Shuisky -->
-<section class="section" id="shuisky" aria-labelledby="shuisky-title"><div class="wrap">
-<p class="kicker">05 / Ход событий · Глава III</p><p class="date">1606–1610</p><h2 id="shuisky-title">Два центра власти</h2>
+<section class="section" id="shuisky" aria-labelledby="shuisky-title">
+<div class="wrap">
+<p class="kicker">05 / Ход событий · Глава III</p>
+<p class="date">1606–1610</p>
+<h2 id="shuisky-title">Два центра власти</h2>
 <p class="lede">В годы правления Василия Шуйского противостояние переросло в масштабный внутренний конфликт. В стране появились соперничающие центры управления.</p>
 <div class="comparison">
-<article><figure class="media portrait"><div class="ph"><strong>Изображение 08</strong><span>Портрет Василия Шуйского</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><p class="date">Москва</p><h3>Василий Шуйский</h3><p>Царь, власть которого признавали не во всех регионах страны.</p></article>
-<article><figure class="media portrait"><div class="ph"><strong>Изображение 09</strong><span>Изображение Лжедмитрия II или Тушинского лагеря</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><p class="date">Тушино</p><h3>Лжедмитрий II</h3><p>Самозванец, создавший в 1608 году под Москвой собственный центр власти с Боярской думой и органами управления.</p></article>
+<article>
+<figure class="media portrait"><img loading="lazy" src="assets/images/08-shuisky.jpg" width="287" height="352" alt="Портрет Василия Шуйского">
+<figcaption>Василий Шуйский; неизвестный художник, XVII–XVIII вв. · <a href="https://commons.wikimedia.org/wiki/File:Vasily_Shuysky.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<p class="date">Москва</p>
+<h3>Василий Шуйский</h3>
+<p>Царь, власть которого признавали не во всех регионах страны.</p>
+</article>
+<article>
+<figure class="media portrait"><img loading="lazy" src="assets/images/09-tushino.jpg" width="1000" height="1568" alt="Условное изображение Лжедмитрия II">
+<figcaption>Лжедмитрий II; неизвестный гравёр XVII–XVIII вв. Условное изображение. · <a href="https://commons.wikimedia.org/wiki/File:False_Dmitriy_II_%28engraving%29_01.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<p class="date">Тушино</p>
+<h3>Лжедмитрий II</h3>
+<p>Самозванец, создавший в 1608 году под Москвой собственный центр власти с Боярской думой и органами управления.</p>
+</article>
 </div>
-<div class="sub grid"><article><p class="date">1606–1607</p><h3>Восстание Ивана Болотникова</h3><p>Участники восстания выступали против Шуйского от имени якобы спасшегося «царя Дмитрия». Среди них были казаки, крестьяне, холопы и служилые люди. Их цели различались, поэтому движение нельзя свести только к крестьянскому восстанию.</p><p>После неудачи под Москвой сторонники Болотникова отступили. В 1607 году правительственные войска взяли Тулу.</p></article><article><p class="date">1607–1610</p><h3>Тушинский лагерь</h3><p>Появление нового самозванца привело к формированию двух соперничающих центров власти — Москвы Шуйского и Тушина Лжедмитрия II. Некоторые города и дворяне меняли сторону по ходу борьбы.</p></article></div>
-<div class="sub split reverse"><figure class="media"><div class="ph"><strong>Изображение 10</strong><span>Карта интервенции или историческая иллюстрация событий 1609–1610 годов</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><div><p class="date">1609–1610</p><h3>Вмешательство соседних государств</h3><p>В 1609 году Шуйский заключил союз со Швецией и получил военную помощь против тушинцев. В том же году король Речи Посполитой Сигизмунд III начал открытую войну и осадил Смоленск.</p><p>Поражение русско-шведского войска при Клушине в 1610 году подорвало власть Шуйского. Его свергли и постригли в монахи. После его падения Швеция стала действовать в собственных интересах и в 1611 году заняла Новгород.</p></div></div>
-</div></section>
+<div class="sub grid">
+<article>
+<p class="date">1606–1607</p>
+<h3>Восстание Ивана Болотникова</h3>
+<p>Участники восстания выступали против Шуйского от имени якобы спасшегося «царя Дмитрия». Среди них были казаки, крестьяне, холопы и служилые люди. Их цели различались, поэтому движение нельзя свести только к крестьянскому восстанию.</p>
+<p>После неудачи под Москвой сторонники Болотникова отступили. В 1607 году правительственные войска взяли Тулу.</p>
+</article>
+<article>
+<p class="date">1607–1610</p>
+<h3>Тушинский лагерь</h3>
+<p>Появление нового самозванца привело к формированию двух соперничающих центров власти — Москвы Шуйского и Тушина Лжедмитрия II. Некоторые города и дворяне меняли сторону по ходу борьбы.</p>
+</article></div>
+<div class="sub split reverse">
+<figure class="media"><img loading="lazy" src="assets/images/10-klushino.png" width="2144" height="1424" alt="Битва при Клушине">
+<figcaption>Шимон Богушович — «Битва при Клушине», около 1620 · <a href="https://commons.wikimedia.org/wiki/File:Battle_of_Klushino_1610.PNG">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure><div>
+<p class="date">1609–1610</p>
+<h3>Вмешательство соседних государств</h3>
+<p>В 1609 году Шуйский заключил союз со Швецией и получил военную помощь против тушинцев. В том же году король Речи Посполитой Сигизмунд III начал открытую войну и осадил Смоленск.</p>
+<p>Поражение русско-шведского войска при Клушине в 1610 году подорвало власть Шуйского. Его свергли и постригли в монахи. После его падения Швеция стала действовать в собственных интересах и в 1611 году заняла Новгород.</p></div></div>
+</div>
+</section>
 <!-- 07 / Militias -->
-<section class="section" id="militias" aria-labelledby="militias-title"><div class="wrap">
-<p class="kicker">06 / Ход событий · Глава IV</p><p class="date">1610–1612</p><h2 id="militias-title">Государство на грани распада</h2>
+<section class="section" id="militias" aria-labelledby="militias-title">
+<div class="wrap">
+<p class="kicker">06 / Ход событий · Глава IV</p>
+<p class="date">1610–1612</p>
+<h2 id="militias-title">Государство на грани распада</h2>
 <p class="lede">После свержения Шуйского в Москве не осталось царя. Вопрос о престоле обострился, а сопротивление иностранному гарнизону стало объединять разные силы.</p>
-<figure class="media wide after-media"><div class="ph"><strong>Изображение 11</strong><span>Историческая картина Москвы периода Семибоярщины или освобождения столицы</span></div><figcaption>Подпись и источник изображения.</figcaption></figure>
-<div class="sub measure"><p class="date">1610</p><h3>Семибоярщина</h3><p>Власть перешла к группе из семи бояр. Они договорились о приглашении на престол сына Сигизмунда III, королевича Владислава, на условиях сохранения православия и существующих порядков. Предполагалось, что Владислав примет православие.</p><p>Осенью 1610 года в Москву вошёл гарнизон Речи Посполитой. Владислав так и не был венчан на русское царство. Патриарх Гермоген выступал против подчинения страны Сигизмунду III и поддерживал сопротивление. Города переписывались между собой, собирали средства и формировали отряды.</p></div>
-<div class="sub"><h3>Два земских ополчения</h3><div class="comparison"><article><p class="date">1611</p><h3>Первое ополчение</h3><figure class="media"><div class="ph"><strong>Изображение 12</strong><span>Историческая иллюстрация Первого ополчения или его руководителей</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><p><strong>Руководители:</strong> Прокопий Ляпунов, Дмитрий Трубецкой и Иван Заруцкий.</p><p>Ополчение подошло к Москве, но разногласия между дворянами и казаками привели к гибели Ляпунова и распаду первоначального объединения. Освободить столицу не удалось. Часть сил осталась под Москвой.</p></article><article><p class="date">1611–1612</p><h3>Второе ополчение</h3><figure class="media"><div class="ph"><strong>Изображение 13</strong><span>Кузьма Минин и Дмитрий Пожарский или сбор Второго ополчения</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><p><strong>Руководители:</strong> Кузьма Минин и Дмитрий Пожарский.</p><p>Ополчение начало формироваться в Нижнем Новгороде: Минин организовал сбор средств, а Пожарский стал военным руководителем. В Ярославле был создан временный орган управления — Совет всей земли. Под Москвой ополчение действовало вместе с оставшимися силами Первого ополчения.</p><p>Осенью 1612 года гарнизон в Кремле капитулировал, и Москва была освобождена.</p></article></div></div>
-<aside class="callout"><h3>Почему Второе ополчение добилось успеха?</h3><p>Оно не только собрало войско, но и наладило его снабжение, привлекло поддержку городов и смогло взаимодействовать с казацкими отрядами, уже находившимися под Москвой.</p></aside>
-</div></section>
+<figure class="media wide after-media"><img loading="lazy" src="assets/images/11-moscow.jpg" width="1937" height="1423" alt="Изгнание поляков из Кремля Пожарским">
+<figcaption>Э. Лисснер — «Изгнание поляков из Кремля Пожарским» (1938) · <a href="https://commons.wikimedia.org/wiki/File:Lissner.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<div class="sub measure">
+<p class="date">1610</p>
+<h3>Семибоярщина</h3>
+<p>Власть перешла к группе из семи бояр. Они договорились о приглашении на престол сына Сигизмунда III, королевича Владислава, на условиях сохранения православия и существующих порядков. Предполагалось, что Владислав примет православие.</p>
+<p>Осенью 1610 года в Москву вошёл гарнизон Речи Посполитой. Владислав так и не был венчан на русское царство. Патриарх Гермоген выступал против подчинения страны Сигизмунду III и поддерживал сопротивление. Города переписывались между собой, собирали средства и формировали отряды.</p></div>
+<div class="sub">
+<h3>Два земских ополчения</h3>
+<div class="comparison">
+<article>
+<p class="date">1611</p>
+<h3>Первое ополчение</h3>
+<figure class="media"><a href="assets/images/12-first-militia.jpg" aria-label="Открыть в полном размере — Несвижский план Москвы 1611 года"><img loading="lazy" src="assets/images/12-first-militia.jpg" width="1600" height="1678" alt="Несвижский план Москвы 1611 года"></a>
+<figcaption>Томаш Маковский — Несвижский план Москвы (1611) · <a href="https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D1%81%D0%B2%D0%B8%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B._1611.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<p><strong>Руководители:</strong> Прокопий Ляпунов, Дмитрий Трубецкой и Иван Заруцкий.</p>
+<p>Ополчение подошло к Москве, но разногласия между дворянами и казаками привели к гибели Ляпунова и распаду первоначального объединения. Освободить столицу не удалось. Часть сил осталась под Москвой.</p>
+</article>
+<article>
+<p class="date">1611–1612</p>
+<h3>Второе ополчение</h3>
+<figure class="media"><img loading="lazy" src="assets/images/13-second-militia.jpg" width="1416" height="1666" alt="Минин обращается к народу">
+<figcaption>К. Е. Маковский — «Воззвание Минина» (1896), фрагмент · <a href="https://commons.wikimedia.org/wiki/File:Makovsky%2C_Konstantin_-_Appeal_of_Minin.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure>
+<p><strong>Руководители:</strong> Кузьма Минин и Дмитрий Пожарский.</p>
+<p>Ополчение начало формироваться в Нижнем Новгороде: Минин организовал сбор средств, а Пожарский стал военным руководителем. В Ярославле был создан временный орган управления — Совет всей земли. Под Москвой ополчение действовало вместе с оставшимися силами Первого ополчения.</p>
+<p>Осенью 1612 года гарнизон в Кремле капитулировал, и Москва была освобождена.</p>
+</article></div></div>
+<aside class="callout">
+<h3>Почему Второе ополчение добилось успеха?</h3>
+<p>Оно не только собрало войско, но и наладило его снабжение, привлекло поддержку городов и смогло взаимодействовать с казацкими отрядами, уже находившимися под Москвой.</p></aside>
+</div>
+</section>
 <!-- 08 / Romanov -->
-<section class="section" id="romanov" aria-labelledby="romanov-title"><div class="wrap">
-<p class="kicker">07 / Ход событий · Глава V</p><div class="center"><p class="big-number">1613</p><h2 id="romanov-title">Начало новой династии</h2><p class="lede measure">В феврале Земский собор избрал царём Михаила Фёдоровича Романова. Ему было 16 лет.</p></div>
-<div class="split after-media"><figure class="media portrait"><div class="ph"><strong>Изображение 14</strong><span>Портрет Михаила Фёдоровича Романова или сцена призвания на царство</span></div><figcaption>Подпись и источник изображения.</figcaption></figure><div><h3>Почему Михаил Романов?</h3><p>Род Романовых был связан с прежней династией: первая жена Ивана IV и мать царя Фёдора Ивановича, Анастасия Романовна, приходилась Михаилу двоюродной бабушкой.</p><p>У историков нет единого объяснения его избрания. Важными обстоятельствами были связь с прежней царской семьёй и возможность для разных политических и общественных групп договориться о его кандидатуре.</p><p>Избрание Михаила положило начало новой династии и позволило приступить к восстановлению центральной власти.</p><aside class="callout"><h3>Два шага к выходу из Смуты</h3><p>В 1612 году освободили столицу. В 1613 году решили вопрос о верховной власти.</p></aside></div></div>
-</div></section>
+<section class="section" id="romanov" aria-labelledby="romanov-title">
+<div class="wrap">
+<p class="kicker">07 / Ход событий · Глава V</p>
+<div class="center">
+<p class="big-number">1613</p>
+<h2 id="romanov-title">Начало новой династии</h2>
+<p class="lede measure">В феврале Земский собор избрал царём Михаила Фёдоровича Романова. Ему было 16 лет.</p></div>
+<div class="split after-media">
+<figure class="media portrait"><img loading="lazy" src="assets/images/14-romanov.jpg" width="712" height="1000" alt="Призвание Михаила Романова на царство">
+<figcaption>Г. И. Угрюмов — «Призвание Михаила Фёдоровича Романова на царство» · <a href="https://commons.wikimedia.org/wiki/File:Vocation_of_Mikhail_Romanov_%28Grigoriy_Ugryumov%29.jpg">Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">PD</a></figcaption></figure><div>
+<h3>Почему Михаил Романов?</h3>
+<p>Род Романовых был связан с прежней династией: первая жена Ивана IV и мать царя Фёдора Ивановича, Анастасия Романовна, приходилась Михаилу двоюродной бабушкой.</p>
+<p>У историков нет единого объяснения его избрания. Важными обстоятельствами были связь с прежней царской семьёй и возможность для разных политических и общественных групп договориться о его кандидатуре.</p>
+<p>Избрание Михаила положило начало новой династии и позволило приступить к восстановлению центральной власти.</p>
+<aside class="callout">
+<h3>Два шага к выходу из Смуты</h3>
+<p>В 1612 году освободили столицу. В 1613 году решили вопрос о верховной власти.</p></aside></div></div>
+</div>
+</section>
 <!-- 09 / Consequences -->
-<section class="section" id="consequences" aria-labelledby="consequences-title"><div class="wrap">
-<p class="kicker">08 / Итоги и последствия</p><h2 id="consequences-title">Цена Смуты</h2><p class="lede">Избрание нового царя не означало немедленного окончания войн и восстановления страны. Последствия кризиса ощущались ещё многие годы.</p>
+<section class="section" id="consequences" aria-labelledby="consequences-title">
+<div class="wrap">
+<p class="kicker">08 / Итоги и последствия</p>
+<h2 id="consequences-title">Цена Смуты</h2>
+<p class="lede">Избрание нового царя не означало немедленного окончания войн и восстановления страны. Последствия кризиса ощущались ещё многие годы.</p>
 <div class="listrows after-media">
-<article><div class="num">01</div><div><h3>Восстановление центральной власти</h3><p>Освобождение Москвы в 1612 году создало условия для избрания царя в 1613 году. Началось восстановление государственного управления.</p></div></article>
-<article><div class="num">02</div><div><h3>Территориальные потери</h3><p><strong>1617 — Столбовский мир.</strong> Швеция вернула Новгород, но сохранила земли, потеря которых лишила Россию выхода к Балтийскому морю.</p><p><strong>1618 — Деулинское перемирие.</strong> К Речи Посполитой отошли Смоленск и ряд других городов и земель.</p><figure class="media wide after-media"><div class="ph"><strong>Изображение 15</strong><span>Карта территориальных изменений по соглашениям 1617 и 1618 годов (при наличии)</span></div><figcaption>Подпись, легенда и источник карты.</figcaption></figure></div></article>
-<article><div class="num">03</div><div><h3>Хозяйственное разорение</h3><p>Военные действия и голод привели к запустению многих районов. Восстановление хозяйства заняло годы.</p></div></article>
-</div></div></section>
+<article>
+<div class="num">01</div><div>
+<h3>Восстановление центральной власти</h3>
+<p>Освобождение Москвы в 1612 году создало условия для избрания царя в 1613 году. Началось восстановление государственного управления.</p></div>
+</article>
+<article>
+<div class="num">02</div><div>
+<h3>Территориальные потери</h3>
+<p><strong>1617 — Столбовский мир.</strong> Швеция вернула Новгород, но сохранила земли, потеря которых лишила Россию выхода к Балтийскому морю.</p>
+<p><strong>1618 — Деулинское перемирие.</strong> К Речи Посполитой отошли Смоленск и ряд других городов и земель.</p>
+<div class="maps after-media">
+<figure class="media"><a href="assets/images/15a-stolbovo.svg" aria-label="Открыть в полном размере — Карта территориальных изменений по Столбовскому миру"><img class="color-map" loading="lazy" src="assets/images/15a-stolbovo.svg" width="366" height="641" alt="Карта территориальных изменений по Столбовскому миру"></a>
+<figcaption>Столбовский мир (1617); Area shifts (2020) · <a href="https://commons.wikimedia.org/wiki/File:1617_Treaty_of_Stolbovo.svg">Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<figure class="media"><a href="assets/images/15b-deulino.png" aria-label="Открыть в полном размере — Карта территориальных изменений по Деулинскому перемирию"><img class="color-map" loading="lazy" src="assets/images/15b-deulino.png" width="2000" height="1568" alt="Карта территориальных изменений по Деулинскому перемирию"></a>
+<figcaption>Деулинское перемирие; Maciej Szczepańczyk (Mathiasrex), на основе Halibutt (2011) · <a href="https://commons.wikimedia.org/wiki/File:Truce_of_Deulino_1618-1619.PNG">Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure></div></div>
+</article>
+<article>
+<div class="num">03</div><div>
+<h3>Хозяйственное разорение</h3>
+<p>Военные действия и голод привели к запустению многих районов. Восстановление хозяйства заняло годы.</p></div>
+</article>
+</div></div>
+</section>
 <!-- 10 / Conclusion -->
-<section class="section" id="conclusion" aria-labelledby="conclusion-title"><div class="wrap">
-<p class="kicker">09 / Заключение</p><h2 id="conclusion-title">От кризиса к восстановлению</h2>
+<section class="section" id="conclusion" aria-labelledby="conclusion-title">
+<div class="wrap">
+<p class="kicker">09 / Заключение</p>
+<h2 id="conclusion-title">От кризиса к восстановлению</h2>
 <p class="lede">Смута показала, как династический кризис в сочетании с голодом, социальными противоречиями и иностранным вмешательством может перерасти в борьбу за саму государственную власть.</p>
 <p class="measure">Выход из кризиса стал возможен благодаря сопротивлению ополчений, поддержке городов и достижению соглашения об избрании нового царя. Восстановление государства, однако, не было одномоментным: после 1613 года предстояло завершить войны и преодолеть хозяйственное разорение.</p>
-<div class="timeline" aria-label="Ключевые даты Смутного времени"><article><strong>1598</strong><h3>Династический кризис</h3><p>Прекращение московской царской линии Рюриковичей.</p></article><article><strong>1612</strong><h3>Освобождение Москвы</h3><p>Капитуляция гарнизона в Кремле.</p></article><article><strong>1613</strong><h3>Избрание царя</h3><p>Начало династии Романовых.</p></article><article><strong>1617–1618</strong><h3>Завершение войн</h3><p>Мир со Швецией и перемирие с Речью Посполитой.</p></article></div>
-</div></section>
+<div class="timeline" aria-label="Ключевые даты Смутного времени">
+<article><strong>1598</strong>
+<h3>Династический кризис</h3>
+<p>Прекращение московской царской линии Рюриковичей.</p>
+</article>
+<article><strong>1612</strong>
+<h3>Освобождение Москвы</h3>
+<p>Капитуляция гарнизона в Кремле.</p>
+</article>
+<article><strong>1613</strong>
+<h3>Избрание царя</h3>
+<p>Начало династии Романовых.</p>
+</article>
+<article><strong>1617–1618</strong>
+<h3>Завершение войн</h3>
+<p>Мир со Швецией и перемирие с Речью Посполитой.</p>
+</article></div>
+</div>
+</section>
 <!-- 11 / Bibliography -->
-<section class="section" id="sources" aria-labelledby="sources-title"><div class="wrap">
-<p class="kicker">10 / Библиография</p><h2 id="sources-title">Источники и исследования</h2><div class="grid">
-<div><h3>Источники эпохи</h3><ul class="sources"><li><strong>Авраамий Палицын.</strong> <i>Сказание Авраамия Палицына.</i><p>Повествовательный источник о Смуте, в том числе об осаде Троице-Сергиева монастыря. Автор был связан с монастырём и описывал события со своей точки зрения.</p></li><li><i>Утверждённая грамота об избрании Михаила Фёдоровича на царство.</i> 1613 г.<p>Официальный документ, обосновывающий избрание нового государя. Это изложение принятого решения, а не стенограмма обсуждений Земского собора.</p></li></ul></div>
-<div><h3>Исторические исследования</h3><ul class="sources"><li><strong>С. Ф. Платонов.</strong> <i>Очерки по истории Смуты в Московском государстве XVI–XVII вв.: опыт изучения общественного строя и сословных отношений в Смутное время.</i><p>Исследование причин Смуты и роли разных общественных групп.</p></li><li><strong>Р. Г. Скрынников.</strong> <i>Россия в начале XVII в. «Смута».</i><p>Исследование политической борьбы, самозванства и иностранного вмешательства.</p></li><li><strong>В. О. Ключевский.</strong> <i>Курс русской истории.</i> Часть III.<p>Лекции о причинах, ходе и последствиях Смутного времени.</p></li></ul></div></div>
-<div class="sub"><h3>О проекте</h3><p>Учебный проект по истории России. Тема курса: «Россия в XVI–XVII вв.».</p><p class="muted">Авторы проекта: [имена трёх участников команды].</p></div>
-</div></section>
+<section class="section" id="sources" aria-labelledby="sources-title">
+<div class="wrap">
+<p class="kicker">10 / Библиография</p>
+<h2 id="sources-title">Источники и исследования</h2>
+<div class="grid">
+<div>
+<h3>Источники эпохи</h3><ul class="sources">
+<li><strong>Авраамий Палицын.</strong> <i>Сказание Авраамия Палицына.</i>
+<p>Повествовательный источник о Смуте, в том числе об осаде Троице-Сергиева монастыря. Автор был связан с монастырём и описывал события со своей точки зрения.</p></li>
+<li><i>Утверждённая грамота об избрании Михаила Фёдоровича на царство.</i> 1613 г.
+<p>Официальный документ, обосновывающий избрание нового государя. Это изложение принятого решения, а не стенограмма обсуждений Земского собора.</p></li></ul></div>
+<div>
+<h3>Исторические исследования</h3><ul class="sources">
+<li><strong>С. Ф. Платонов.</strong> <i>Очерки по истории Смуты в Московском государстве XVI–XVII вв.: опыт изучения общественного строя и сословных отношений в Смутное время.</i>
+<p>Исследование причин Смуты и роли разных общественных групп.</p></li>
+<li><strong>Р. Г. Скрынников.</strong> <i>Россия в начале XVII в. «Смута».</i>
+<p>Исследование политической борьбы, самозванства и иностранного вмешательства.</p></li>
+<li><strong>В. О. Ключевский.</strong> <i>Курс русской истории.</i> Часть III.
+<p>Лекции о причинах, ходе и последствиях Смутного времени.</p></li></ul></div></div>
+<div class="sub">
+<h3>О проекте</h3>
+<h4 class="kicker authors-title">Авторы проекта</h4>
+<ul class="authors">
+<li>Абрамов Матвей</li>
+<li>Коноплёва Елизавета</li>
+<li>Шпринц Кристина</li>
+</ul>
+<p class="project-note">НИУ ВШЭ · Школа дизайна · 2026<br>
+Учебный проект по истории России. Тема курса: «Россия в XVI–XVII вв.».</p>
+</div>
+</div>
+</section>
 </main>
-<footer class="footer"><div class="wrap"><span>Смутное время · Учебный исторический проект</span><a href="#top">Наверх ↑</a></div></footer>
+<footer class="footer">
+<div class="wrap"><span>Смутное время · Учебный исторический проект</span><a href="#top">Наверх ↑</a></div></footer>
 </body></html>
